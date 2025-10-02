@@ -1,0 +1,9 @@
+/* Write your CSS code here */
+.ul {
+  display: flex;
+}
+
+li {
+  margin: 30px;
+  list-style-type: none;
+}
